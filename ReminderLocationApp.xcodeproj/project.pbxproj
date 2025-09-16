@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CE2E21272E76467500D4E80F /*  Reminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2E21262E76467500D4E80F /*  Reminder.swift */; };
+		CE2E212A2E76470300D4E80F /*  ReminderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2E21292E76470200D4E80F /*  ReminderViewModel.swift */; };
+		CE2E212D2E7647E100D4E80F /*  MapPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2E212C2E7647E100D4E80F /*  MapPickerView.swift */; };
+		CE2E213D2E76526700D4E80F /*  LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2E213C2E76526700D4E80F /*  LocationManager.swift */; };
+		CE2E21412E7853EF00D4E80F /* ReminderDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2E21402E7853EF00D4E80F /* ReminderDetailView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		CE2E21062E7644B100D4E80F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,11 +35,29 @@
 		CE2E20F82E7644AC00D4E80F /* ReminderLocationApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReminderLocationApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE2E21052E7644B100D4E80F /* ReminderLocationAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReminderLocationAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE2E210F2E7644B100D4E80F /* ReminderLocationAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReminderLocationAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE2E21262E76467500D4E80F /*  Reminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = " Reminder.swift"; sourceTree = "<group>"; };
+		CE2E21292E76470200D4E80F /*  ReminderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = " ReminderViewModel.swift"; sourceTree = "<group>"; };
+		CE2E212C2E7647E100D4E80F /*  MapPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = " MapPickerView.swift"; sourceTree = "<group>"; };
+		CE2E213C2E76526700D4E80F /*  LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = " LocationManager.swift"; sourceTree = "<group>"; };
+		CE2E21402E7853EF00D4E80F /* ReminderDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CE2E213B2E76519C00D4E80F /* Exceptions for "ReminderLocationApp" folder in "ReminderLocationApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CE2E20F72E7644AC00D4E80F /* ReminderLocationApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		CE2E20FA2E7644AC00D4E80F /* ReminderLocationApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CE2E213B2E76519C00D4E80F /* Exceptions for "ReminderLocationApp" folder in "ReminderLocationApp" target */,
+			);
 			path = ReminderLocationApp;
 			sourceTree = "<group>";
 		};
@@ -75,6 +101,11 @@
 		CE2E20EF2E7644AC00D4E80F = {
 			isa = PBXGroup;
 			children = (
+				CE2E213C2E76526700D4E80F /*  LocationManager.swift */,
+				CE2E212B2E76476800D4E80F /*  View  */,
+				CE2E21282E7646C000D4E80F /*  ViewModel */,
+				CE2E21232E76451500D4E80F /*  Models  */,
+				CE2E21222E7644ED00D4E80F /*  Shared */,
 				CE2E20FA2E7644AC00D4E80F /* ReminderLocationApp */,
 				CE2E21082E7644B100D4E80F /* ReminderLocationAppTests */,
 				CE2E21122E7644B100D4E80F /* ReminderLocationAppUITests */,
@@ -90,6 +121,38 @@
 				CE2E210F2E7644B100D4E80F /* ReminderLocationAppUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		CE2E21222E7644ED00D4E80F /*  Shared */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = " Shared";
+			sourceTree = "<group>";
+		};
+		CE2E21232E76451500D4E80F /*  Models  */ = {
+			isa = PBXGroup;
+			children = (
+				CE2E21262E76467500D4E80F /*  Reminder.swift */,
+			);
+			path = " Models ";
+			sourceTree = "<group>";
+		};
+		CE2E21282E7646C000D4E80F /*  ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				CE2E21292E76470200D4E80F /*  ReminderViewModel.swift */,
+			);
+			path = " ViewModel";
+			sourceTree = "<group>";
+		};
+		CE2E212B2E76476800D4E80F /*  View  */ = {
+			isa = PBXGroup;
+			children = (
+				CE2E212C2E7647E100D4E80F /*  MapPickerView.swift */,
+				CE2E21402E7853EF00D4E80F /* ReminderDetailView.swift */,
+			);
+			path = " View ";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -236,6 +299,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CE2E212D2E7647E100D4E80F /*  MapPickerView.swift in Sources */,
+				CE2E213D2E76526700D4E80F /*  LocationManager.swift in Sources */,
+				CE2E212A2E76470300D4E80F /*  ReminderViewModel.swift in Sources */,
+				CE2E21412E7853EF00D4E80F /* ReminderDetailView.swift in Sources */,
+				CE2E21272E76467500D4E80F /*  Reminder.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -397,6 +465,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ReminderLocationApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -424,6 +493,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ReminderLocationApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

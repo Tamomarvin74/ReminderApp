@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key> Privacy - Location Always Usage Description for older iOS versions.</key>
+	<string></string>
+	<key> Privacy - Location Always and When In Use Usage Description</key>
+	<string>Needed to notify you when you arrive at your reminder locations.</string>
+	<key> Privacy - Location When In Use Usage Description</key>
+	<string>Needed to show your current location and let you pick reminder locations.</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>Privacy - Location When In Use Usage Description
+</string>
+		</dict>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array/>
+</dict>
+</plist>
